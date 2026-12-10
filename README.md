@@ -15,4 +15,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Ajay1220/leetcode-solution/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Ajay1220/leetcode-solution/tree/master/0052-n-queens-ii) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Ajay1220/leetcode-solution/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Ajay1220/leetcode-solution/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Ajay1220/leetcode-solution/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
