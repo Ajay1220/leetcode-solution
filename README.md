@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ajay1220/leetcode-solution/tree/master/0001-two-sum) |
 | [0051-n-queens](https://github.com/Ajay1220/leetcode-solution/tree/master/0051-n-queens) |
 ## Backtracking
 |  |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Ajay1220/leetcode-solution/tree/master/0070-climbing-stairs) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Ajay1220/leetcode-solution/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
