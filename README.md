@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Ajay1220/leetcode-solution/tree/master/0027-remove-element) |
 | [0051-n-queens](https://github.com/Ajay1220/leetcode-solution/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/Ajay1220/leetcode-solution/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Ajay1220/leetcode-solution/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ajay1220/leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ajay1220/leetcode-solution/tree/master/0020-valid-parentheses) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
