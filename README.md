@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Ajay1220/leetcode-solution/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/Ajay1220/leetcode-solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Ajay1220/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Backtracking
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ajay1220/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Ajay1220/leetcode-solution/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Ajay1220/leetcode-solution/tree/master/0070-climbing-stairs) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Ajay1220/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
