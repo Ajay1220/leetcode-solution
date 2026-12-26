@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Ajay1220/leetcode-solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ajay1220/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1929-concatenation-of-array](https://github.com/Ajay1220/leetcode-solution/tree/master/1929-concatenation-of-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -92,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ajay1220/leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Ajay1220/leetcode-solution/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
