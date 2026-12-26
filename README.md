@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Ajay1220/leetcode-solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Ajay1220/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ajay1220/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0485-max-consecutive-ones](https://github.com/Ajay1220/leetcode-solution/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/Ajay1220/leetcode-solution/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Ajay1220/leetcode-solution/tree/master/1929-concatenation-of-array) |
 ## Backtracking
