@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ajay1220/leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Ajay1220/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/Ajay1220/leetcode-solution/tree/master/0202-happy-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ajay1220/leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ajay1220/leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Ajay1220/leetcode-solution/tree/master/0058-length-of-last-word) |
 | [1768-merge-strings-alternately](https://github.com/Ajay1220/leetcode-solution/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ajay1220/leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Ajay1220/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
